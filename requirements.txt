@@ -1,0 +1,12 @@
+#pip install -r requirements.txt
+#uvicorn mcp.server:app --app-dir src --port 8001
+fastapi
+uvicorn
+openai
+chromadb
+sentence-transformers
+ollama
+python-multipart
+python-dotenv
+pydantic
+requests
